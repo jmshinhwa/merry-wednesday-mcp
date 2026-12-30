@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jmshinhwa/rulestamp-merry-wednesday-product-photo-video-ad",
+  "title": "Merry Wednesday by Rulestamp",
+  "description": "Turn one product photo into a 10s vertical video ad. Real footage, your exact product pixels.",
+  "version": "1.0.0",
+  "websiteUrl": "https://jmshinhwa.org/merry-wednesday/",
+  "repository": {
+    "url": "https://github.com/jmshinhwa/merry-wednesday-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://mcp.getreadystack.com/adfilm/f/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.getreadystack.com/adfilm/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Rulestamp",
+      "what_you_hold": "A finished 8 to 11 second vertical MP4 video ad (1080x1920, with sound) made from your real product photo, real filmed Pexels stock footage, set typography, and computed sound. No picture, film or sound is generated: two small segmentation networks (BiRefNet lite, ISNet) find your product outline so every pixel on your product stays yours. Your own assistant writes the concept and inspects still frames before the film is rendered.",
+      "needs": "No account, no API key. Pass a public product photo URL or shop page URL, or call open_product with no address to receive a private drop page. Daily free limits apply.",
+      "tools": [
+        "open_product",
+        "find_footage",
+        "look_at_footage",
+        "try_film",
+        "finish_film"
+      ],
+      "privacy": "https://jmshinhwa.org/privacy/",
+      "support": "support@jmshinhwa.org",
+      "note": "Operated by Rulestamp / jmshinhwa.org. Photos are processed on our servers in the US and South Korea and deleted after 30 days (1 day without a film), or immediately via the Delete button on the film page. Not affiliated with Anthropic or OpenAI."
+    }
+  }
+}
