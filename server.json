@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.jmshinhwa/rulestamp-merry-wednesday-product-photo-video-ad",
-  "title": "Merry Wednesday by Rulestamp",
-  "description": "Turn one product photo into a 10s vertical video ad. Real footage, your exact product pixels.",
-  "version": "1.0.0",
+  "title": "Product Video Ads & Reels by Merry Wednesday",
+  "description": "One product photo in, a finished 10s Reels or TikTok ad out. Product never redrawn. No account.",
+  "version": "1.0.1",
   "websiteUrl": "https://jmshinhwa.org/merry-wednesday/",
   "repository": {
     "url": "https://github.com/jmshinhwa/merry-wednesday-mcp",

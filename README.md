@@ -1,11 +1,11 @@
-# Merry Wednesday by Rulestamp
+# Merry Wednesday: one product photo in, a finished 10-second video ad out
 
 **You have one photo of the thing you sell and nothing to post. Say so to Claude. A few minutes later there is a 10-second video ad with your own product in it.**
 
-| The photo you hand over | The 10-second ad your assistant makes | Watch with sound (1080×1920 MP4) |
+| The photo you hand over | The ad your assistant makes | Its words |
 | :---: | :---: | :--- |
-| <img src="assets/hat.jpg" width="210" alt="Yellow hand-knitted wool hat"> | <img src="assets/hat.gif" width="220" alt="Finished 10s ad: Wool, before the knitting. Sheep not included."> | **"Wool, before the knitting. / Evening two. / Sheep not included."**<br>[Open MP4 (EN)](https://jmshinhwa.org/merry-wednesday/a/hat.mp4) · [4-frame strip](assets/hat_strip.jpg) |
-| <img src="assets/mug.jpg" width="210" alt="Hand-painted cherry ceramic mug"> | <img src="assets/mug.gif" width="220" alt="Finished 10s ad: Cherry season is over. Cherries, all winter."> | **"Cherry season is over. / Not these. / Cherries, all winter."**<br>[Open MP4 (EN)](https://jmshinhwa.org/merry-wednesday/a/mug.mp4) · [4-frame strip](assets/mug_strip.jpg) |
+| ![A yellow hand-knitted wool hat, the seller's photo](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/hat_card.jpg) | [![The finished ad: a sheep, then the hat on the sheep. Press to play it with sound](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/hat.gif)](https://jmshinhwa.org/merry-wednesday/a/hat.mp4) | **"Wool, before the knitting.<br>Evening two.<br>Sheep not included."**<br><br>[▶ Play it with sound](https://jmshinhwa.org/merry-wednesday/a/hat.mp4)<br>1080×1920 MP4 |
+| ![A mug with hand-painted cherries, the seller's photo](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/mug_card.jpg) | [![The finished ad: two cherries on a twig, then the mug in the snow. Press to play it with sound](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/mug.gif)](https://jmshinhwa.org/merry-wednesday/a/mug.mp4) | **"Cherry season is over.<br>Not these.<br>Cherries, all winter."**<br><br>[▶ Play it with sound](https://jmshinhwa.org/merry-wednesday/a/mug.mp4)<br>1080×1920 MP4 |
 
 Your assistant has the idea and looks at stills of its own film. Our machines cut your product out of your photo, set it into filmed footage, set the words as type and add the sound. Back comes a 1080×1920 MP4 you can use for your business. **No picture, video or audio is generated**, so your product, its shape and its label stay what they are in your photo.
 
@@ -16,13 +16,15 @@ Your assistant has the idea and looks at stills of its own film. Our machines cu
 ### And next week?
 The same seller came back in the same chat: *"same mug, i need another one for next week."* Claude counted the painted cherries in the photo and answered with **"Day 4 of eating more fruit."** *(an untouched fruit bowl)* **"17 cherries."** *(a counter runs up the mug)* **"Not one eaten. Still counts."** Its advice: post it on Monday, 4 January, so that "Day 4" is true. *(Our own test of 31 December 2026, a made-up shop.)*
 
+In a new chat it works, too. Under every finished film stands one sentence to copy. Whoever gets it, Claude or another assistant, finds the photo again and is told which lines are used up. The photo waits 30 days, and every new film starts them anew.
+
 ### More unbranded films made the same way (EN · JA · DE)
 
-| Product photo | Finished 4-beat storyboard | Watch MP4 |
+| The photo | Four moments of the film | Its words |
 | :---: | :---: | :--- |
-| <img src="assets/teapot.jpg" width="90" alt="Clay teapot"> | <img src="assets/teapot_strip.jpg" width="480" alt="Japanese clay teapot ad"> | **JA:** 「定員、一名。 / こちらも、定員一名。※猫は付きません。」<br>[teapot.mp4](https://jmshinhwa.org/merry-wednesday/a/teapot.mp4) |
-| <img src="assets/cars.jpg" width="90" alt="Wooden toy cars"> | <img src="assets/cars_strip.jpg" width="480" alt="German wooden toy cars ad"> | **DE:** "Brumm. / Motor nicht enthalten. / Brumm machst du selbst."<br>[cars.mp4](https://jmshinhwa.org/merry-wednesday/a/cars.mp4) |
-| <img src="assets/glasses.jpg" width="90" alt="Wooden-temple sunglasses"> | <img src="assets/glasses_strip.jpg" width="480" alt="German sunglasses ad"> | **DE:** "Die meisten Bäume sehen nie das Meer. / Dieses Holz schon."<br>[glasses.mp4](https://jmshinhwa.org/merry-wednesday/a/glasses.mp4) |
+| ![A clay teapot](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/teapot_card.jpg) | [![Four moments of the Japanese teapot ad](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/teapot_strip_card.jpg)](https://jmshinhwa.org/merry-wednesday/a/teapot.mp4) | **JA:** 「定員、一名。 / こちらも、定員一名。※猫は付きません。」<br>[▶ Play it with sound](https://jmshinhwa.org/merry-wednesday/a/teapot.mp4) |
+| ![Wooden toy cars](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/cars_card.jpg) | [![Four moments of the German toy car ad](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/cars_strip_card.jpg)](https://jmshinhwa.org/merry-wednesday/a/cars.mp4) | **DE:** "Brumm. / Motor nicht enthalten. / Brumm machst du selbst."<br>[▶ Play it with sound](https://jmshinhwa.org/merry-wednesday/a/cars.mp4) |
+| ![Sunglasses with wooden temples](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/glasses_card.jpg) | [![Four moments of the German sunglasses ad](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/glasses_strip_card.jpg)](https://jmshinhwa.org/merry-wednesday/a/glasses.mp4) | **DE:** "Die meisten Bäume sehen nie das Meer. / Dieses Holz schon."<br>[▶ Play it with sound](https://jmshinhwa.org/merry-wednesday/a/glasses.mp4) |
 
 *(Made-up shops. Product photos from free picture libraries, no brand marks.)*
 
