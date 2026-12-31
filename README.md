@@ -13,6 +13,20 @@ Your assistant has the idea and looks at stills of its own film. Our machines cu
 
 **Free within a daily limit, no account, no key.** Endpoint (Streamable HTTP): `https://mcp.getreadystack.com/adfilm/mcp` · Web page: [jmshinhwa.org/merry-wednesday](https://jmshinhwa.org/merry-wednesday/) · Official MCP Registry: `io.github.jmshinhwa/rulestamp-merry-wednesday-product-photo-video-ad`
 
+### Can Claude do this without the connector?
+Yes, if it is Claude Code on a computer with ffmpeg, and it does it well. On 1 January 2027 two fresh Claudes (Opus 5.6) got the same photo and the same sentence, one run each: *"Make a ten-second vertical video ad with sound out of this photo of my bowl."*
+
+| The photo | Claude Code alone: 12 min 43 s | Claude with this connector: 5 min 43 s |
+| :---: | :---: | :---: |
+| ![A white bowl with painted green leaves, on two little feet](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/bowl_card.jpg) | [![The ad Claude Code drew by itself: leaves grow back onto an empty bowl](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/claude_alone.gif)](https://jmshinhwa.org/merry-wednesday/a/cc_plain.mp4) | [![The ad Claude made with the connector: the bowl walks into a filmed garden](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/claude_with_tool.gif)](https://jmshinhwa.org/merry-wednesday/a/cc_conn.mp4) |
+| | It wiped the painted leaves off the bowl and let them grow back. A lovely idea; the empty bowl never existed, and the wall behind it is a colour. | A filmed garden and a filmed table; the bowl stays the photo. It threw its first film away, because our engine had given the feet dark tips. (Mended the same night.) |
+
+Neither knew of the other. Both let the bowl walk. **[Both films with sound, and what each Claude plan can do](https://jmshinhwa.org/can-claude-make-videos/?ref=github)** · [Both at work under one clock, 93 seconds](https://www.youtube.com/watch?v=Fz3giUCyJCQ) · [The same photo, given to OpenAI's model](https://jmshinhwa.org/can-chatgpt-make-videos/?ref=github)
+
+**And one idea nobody had asked for.** The sentence was Portuguese, the product a crocheted strawberry. Claude went looking for a snail: "He walked all morning for a strawberry. It's crochet. Sorry, buddy." *(This version with English words; the snail is filmed, the strawberry is one photo.)*
+
+![A real snail reaches a crocheted strawberry and touches it with its feeler](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/snail.gif)
+
 ### And next week?
 The same seller came back in the same chat: *"same mug, i need another one for next week."* Claude counted the painted cherries in the photo and answered with **"Day 4 of eating more fruit."** *(an untouched fruit bowl)* **"17 cherries."** *(a counter runs up the mug)* **"Not one eaten. Still counts."** Its advice: post it on Monday, 4 January, so that "Day 4" is true. *(Our own test of 31 December 2026, a made-up shop.)*
 
