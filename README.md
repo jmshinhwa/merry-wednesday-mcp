@@ -9,6 +9,8 @@
 
 Your assistant has the idea and looks at stills of its own film. Our machines cut your product out of your photo, set it into filmed footage, set the words as type and add the sound. Back comes a 1080×1920 MP4 you can use for your business. **No picture, video or audio is generated**, so your product, its shape and its label stay what they are in your photo.
 
+**Claude Code or Cowork? [Merry Wednesday is in Claude's directory](https://claude.ai/customize/plugins/id/4cb0f39b-a1e6-47cc-9de3-902e1d56357f%40anthropic-plugin-directory?via=directory)**, since 31 December 2026.
+
 **Free within a daily limit, no account, no key.** Endpoint (Streamable HTTP): `https://mcp.getreadystack.com/adfilm/mcp` · Web page: [jmshinhwa.org/merry-wednesday](https://jmshinhwa.org/merry-wednesday/) · Official MCP Registry: `io.github.jmshinhwa/rulestamp-merry-wednesday-product-photo-video-ad`
 
 ### And next week?
@@ -60,8 +62,10 @@ Or add manually in **Settings → Connectors → Add custom connector**:
 Docs verified 31 Dec 2026: [Directory connectors vs custom connectors](https://claude.com/docs/connectors/building/directory-vs-custom) · [Add a custom connector](https://claude.com/docs/connectors/custom/add-unlisted).
 *Note: Per Anthropic's docs, custom connectors do not receive files attached directly to a Claude chat ([file transfers](https://claude.com/docs/connectors/building/files)), so give a public photo/shop URL or let Claude give you the private upload link. We walked the full pipeline live in Claude Code CLI; `claude.ai` web and iPhone custom-connector flows have not yet been walked by us end-to-end.*
 
-### 2. Claude Code (tried 31 Dec 2026)
-As a plugin, with two skills (*make the ad* and *make the next one without repeating yourself*):
+### 2. Claude Code and Cowork: the plugin, from Claude's directory
+**[Open it in Claude's directory](https://claude.ai/customize/plugins/id/4cb0f39b-a1e6-47cc-9de3-902e1d56357f%40anthropic-plugin-directory?via=directory)** (you need to be signed in to Claude). It brings two skills: *make the ad* and *make the next one without repeating yourself*.
+
+Or type it into Claude Code (tried 31 Dec 2026):
 ```
 /plugin marketplace add jmshinhwa/merry-wednesday-mcp
 /plugin install merry-wednesday@merry-wednesday
