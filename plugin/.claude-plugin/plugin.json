@@ -1,0 +1,28 @@
+{
+  "name": "merry-wednesday",
+  "displayName": "Product Video Ad Maker by Merry Wednesday",
+  "version": "1.0.0",
+  "description": "Make product video ads from one photo. Your real product in really filmed scenes, 10 seconds, finished, for Reels, TikTok and Shorts.",
+  "author": {
+    "name": "Rulestamp",
+    "email": "support@jmshinhwa.org",
+    "url": "https://jmshinhwa.org/merry-wednesday/"
+  },
+  "homepage": "https://jmshinhwa.org/merry-wednesday/",
+  "repository": "https://github.com/jmshinhwa/merry-wednesday-mcp",
+  "license": "MIT",
+  "keywords": [
+    "video ad maker",
+    "product video",
+    "video ads",
+    "product photo",
+    "reels",
+    "tiktok",
+    "shorts",
+    "etsy",
+    "shopify",
+    "small business"
+  ],
+  "privacyPolicyUrl": "https://jmshinhwa.org/privacy/",
+  "supportUrl": "https://jmshinhwa.org/merry-wednesday/"
+}

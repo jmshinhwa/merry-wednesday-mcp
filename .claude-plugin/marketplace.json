@@ -1,0 +1,12 @@
+{
+  "name": "merry-wednesday",
+  "owner": { "name": "Rulestamp", "email": "support@jmshinhwa.org" },
+  "metadata": { "description": "One product photo becomes a finished 10-second video ad, inside your own Claude." },
+  "plugins": [
+    {
+      "name": "merry-wednesday",
+      "source": "./plugin",
+      "description": "Make product video ads from one photo. Your real product in really filmed scenes, 10 seconds, finished, for Reels, TikTok and Shorts."
+    }
+  ]
+}
