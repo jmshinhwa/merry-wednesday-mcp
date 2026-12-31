@@ -28,11 +28,13 @@ The same seller came back in the same chat: *"same mug, i need another one for n
 
 ## The one sentence to say
 
-Once connected, paste one sentence into your chat:
+No photo at hand? Try it with our hat. Once connected, paste this into your chat:
 
 ```text
-Make a 10-second vertical video ad out of this product photo: https://example.com/my-product.jpg
+Make a 10-second vertical video ad out of this product photo: https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/hat_photo.jpg
 ```
+
+Then put the address of your own photo there, or of the product's page in your shop.
 
 Photo only on your phone or laptop? Just say:
 

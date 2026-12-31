@@ -13,6 +13,8 @@ Claude has the idea, chooses the scenes and looks at stills of its own film unti
 - "Make a video ad out of my product photo." The photo is on your phone? Claude gives you a page where you drop it.
 - "Same product, new idea, for next week."
 
+No photo at hand? Try our hat: https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/hat_photo.jpg
+
 Write in your own language. Films in English, German, Spanish, Portuguese and Japanese have come out of it so far.
 
 ## What it doesn't do
