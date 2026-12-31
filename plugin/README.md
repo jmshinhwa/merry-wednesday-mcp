@@ -1,6 +1,6 @@
-# Product Video Ad Maker by Merry Wednesday
+# Product Video Ads & Reels by Merry Wednesday
 
-You have one photo of the thing you sell and nothing to post. Say so. A few minutes later there is a 10-second ad with your own product in it.
+You have one photo of the thing you sell and nothing to post. Say so. A few minutes later there is a 10-second video ad with your own product in it, ready for Instagram Reels, TikTok or YouTube Shorts.
 
 > "Can you make a reel for my mug? I have no idea what to film."
 
