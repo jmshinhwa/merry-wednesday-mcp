@@ -23,11 +23,17 @@ Write in your own language. Films in English, German, Spanish, Portuguese and Ja
 - It doesn't post anywhere. You get the film.
 - A dark or tiny photo makes a weak film. One product, whole, in front of something plain works best.
 
+## If something doesn't work
+- **"Too few pixels":** give the original photo, not a small preview.
+- **The wrong thing was cut out:** say "only the mug, without the log". Claude draws a closer box.
+- **The film takes longer than a few minutes:** say "is it ready?". The film's page fills up by itself, too.
+- **Anything else:** support@jmshinhwa.org
+
 ## What it costs
 Films made here are free within a daily limit: at most 3 for one product, and 40 a day for everybody together. No account, no card. When the day's films are used up, Claude tells you when it goes on. Who needs films every week can buy some at jmshinhwa.org/merry-wednesday and gets an address of their own for Claude with them.
 
 ## What is sent, where, and for how long
-This plugin contains two skills written as text and the address of one remote server, `https://mcp.getreadystack.com/adfilm/mcp`, run by Rulestamp. It contains no code and no hooks, and it reads none of your files.
+This plugin contains two skills written as text (with one page on how a film is written) and the address of one remote server, `https://mcp.getreadystack.com/adfilm/mcp`, run by Rulestamp. It contains no code and no hooks, and it reads none of your files.
 - **Sent to that server:** the photo or shop address you give, or the photo you drop on its page; the short searches for footage; the storyboard of the film.
 - **Sent on:** only the footage searches, to Pexels. Never your photo.
 - **Where:** our own machines in the United States and South Korea.

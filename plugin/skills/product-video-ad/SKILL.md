@@ -13,7 +13,7 @@ The person sells something, often made by hand, and has no film of it. You have 
 - Look at the cut-out before anything else. Something came along that isn't the product, or a piece is missing: cut again with `around`.
 
 ## The idea
-`open_product` returns a page on how a film is written. Follow it. Three things decide whether anybody stops scrolling:
+How a film is written, and what the tools can paint, stands in [film-guide.md](film-guide.md) beside this page. Read it before you think of an idea. Three things decide whether anybody stops scrolling:
 - **It fits only this product.** Put another product in its place. If the film still works, look further.
 - **Read the label, the shape, the wear, the date.** The best lines come from something true that stands in the photo and that nobody has said.
 - **Write in the language the customers buy in**, the way a dry, friendly person of that country would say it. Never translate a joke. Make a new one.
