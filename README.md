@@ -32,7 +32,13 @@ In a new chat it works, too. Under every finished film stands one sentence to co
 
 ## The one sentence to say
 
-No photo at hand? Try it with our hat. Once connected, paste this into your chat:
+**Nothing to install, if your assistant may use a shell** (Claude Code, for one). Paste this, and it finds the tools by itself. No photo at hand? This one is our hat:
+
+```text
+Use Merry Wednesday (https://mcp.getreadystack.com/adfilm/mcp) and make a 10-second vertical video ad out of this product photo: https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/hat_photo.jpg
+```
+
+In any other chat, add it first (below), then say:
 
 ```text
 Make a 10-second vertical video ad out of this product photo: https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/hat_photo.jpg
