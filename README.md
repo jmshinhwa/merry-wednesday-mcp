@@ -28,6 +28,13 @@ Neither knew of the other. Both let the bowl walk. **[Both films with sound, and
 ![A real snail reaches a crocheted strawberry and touches it with its feeler](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/snail.gif)
 
 ### And next week?
+
+**Same cherry mug, a second ad.** For our 2 January demo, a fresh chat used the saved photo. Two birds huddle on a branch. On the mug, even the cherries are paired up. Then the camera finds the one on the handle.
+
+[![Stills from the second ad: two birds, the painted mug, and the cherry on its handle](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/mug-second-stills.jpg)](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/mug-second.mp4)
+
+[Watch the first ad](https://jmshinhwa.org/merry-wednesday/a/mug.mp4) · [Watch the second ad with sound](https://raw.githubusercontent.com/jmshinhwa/merry-wednesday-mcp/main/assets/mug-second.mp4)
+
 The same seller came back in the same chat: *"same mug, i need another one for next week."* Claude counted the painted cherries in the photo and answered with **"Day 4 of eating more fruit."** *(an untouched fruit bowl)* **"17 cherries."** *(a counter runs up the mug)* **"Not one eaten. Still counts."** Its advice: post it on Monday, 4 January, so that "Day 4" is true. *(Our own test of 31 December 2026, a made-up shop.)*
 
 In a new chat it works, too. Under every finished film stands one sentence to copy. Whoever gets it, Claude or another assistant, finds the photo again and is told which lines are used up. The photo waits 30 days, and every new film starts them anew.
